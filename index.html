@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Company - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="brand">
+        <img src="c:\Users\Hype\Downloads\Revou.png" alt="logo" class="logo" onerror="this.style.display='none'"/>
+        <span class="brand-name">My Company</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profil Kami</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#message">Message Us</a></li>
+      </ul>
+      <button id="setNameBtn" class="btn small">Atur Nama</button>
+      <button id="toggleMenu" class="hamburger" aria-label="menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO / WELCOME -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1 id="welcomeText">Hai, <span id="guestName">Pengunjung</span> 👋</h1>
+        <p class="lead">Selamat datang di website profil perusahaan. Jelajahi profil, visi & misi, serta hubungi kami lewat formulir di bawah.</p>
+      </div>
+      <div class="hero-banner">
+        <img src="assets/banner.jpg" alt="banner" onerror="this.src='https://via.placeholder.com/1050x360?text=Banner'"/>
+      </div>
+    </section>
+
+    <!-- OUR HEADQUARTERS -->
+    <section id="profile" class="headquarters">
+      <h2>Our Headquarter</h2>
+      <div class="hq-list">
+        <div class="hq-item">
+          <div class="hq-circle"><img src="https://via.placeholder.com/120" alt="Jakarta"></div>
+          <p>Jakarta</p>
+        </div>
+        <div class="hq-item">
+          <div class="hq-circle"><img src="https://via.placeholder.com/120" alt="Bandung"></div>
+          <p>Bandung</p>
+        </div>
+        <div class="hq-item">
+          <div class="hq-circle"><img src="https://via.placeholder.com/120" alt="Surabaya"></div>
+          <p>Surabaya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO (placeholder sesuai mockup) -->
+    <section id="portfolio" class="portfolio">
+      <h2>Portfolio</h2>
+      <div class="portfolio-grid">
+        <div class="card">Project A</div>
+        <div class="card">Project B</div>
+        <div class="card">Project C</div>
+      </div>
+    </section>
+
+    <!-- MESSAGE US -->
+    <section id="message" class="message-section">
+      <h2>Message Us</h2>
+      <div class="message-wrap">
+        <form id="messageForm" class="message-form" novalidate>
+          <label for="name">Nama</label>
+          <input id="name" name="name" type="text" placeholder="Nama lengkap" />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="email@contoh.com" />
+
+          <label for="phone">Nomor HP</label>
+          <input id="phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" />
+
+          <label for="messageText">Pesan</label>
+          <textarea id="messageText" name="messageText" rows="5" placeholder="Tulis pesan Anda..."></textarea>
+
+          <button type="submit" class="btn">Kirim</button>
+        </form>
+
+        <aside class="message-output" id="outputBox" aria-live="polite">
+          <p><strong>Current Time:</strong> <span id="currentTime"></span></p>
+          <div class="output-field"><strong>Nama:</strong> <span id="outName">-</span></div>
+          <div class="output-field"><strong>Email:</strong> <span id="outEmail">-</span></div>
+          <div class="output-field"><strong>Nomor HP:</strong> <span id="outPhone">-</span></div>
+          <div class="output-field"><strong>Pesan:</strong> <span id="outMessage">-</span></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created by RevolJ — &copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
